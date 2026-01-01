@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9194251161573616736
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9194251161573616750}
+  - component: {fileID: 9194251161573616737}
+  m_Layer: 0
+  m_Name: LevelTemplates
+  m_TagString: Rooms
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9194251161573616750
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9194251161573616736}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9194251161573616737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9194251161573616736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b79696f2058142419110a76180cee1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  topRooms:
+  - {fileID: 1958438413528271734, guid: db4fc76041d3ca841a5cf0361925b72e, type: 3}
+  - {fileID: 7507828834540974668, guid: 0693672ce0a3b9e4d8fc1d476070bc29, type: 3}
+  - {fileID: 1958438413528271734, guid: d7c2955aec4cf474c9a0419043079e3f, type: 3}
+  - {fileID: 7507828834540974668, guid: 7c9e9a722ba19274bb9b2bdb4bda0ac0, type: 3}
+  - {fileID: 7507828834540974668, guid: ddbfe42e9ad59ff408d5d0a350ca605c, type: 3}
+  - {fileID: 7507828834540974668, guid: 30705d777bae5ef4ebfbc734b01cd8c1, type: 3}
+  - {fileID: 7507828834540974668, guid: 99f532442d215aa4fb7c9294bd09f505, type: 3}
+  - {fileID: 7507828834540974668, guid: 60e0dfed1a83a4d43aa6257975cc9e2c, type: 3}
+  - {fileID: 7507828834540974668, guid: 73c79cb763d69e64b99d8754f3f548aa, type: 3}
+  - {fileID: 7507828834540974668, guid: de7cd02120c4bdf4385e7b8f762897a4, type: 3}
+  - {fileID: 7507828834540974668, guid: 79da4fa3ec2e6aa4b88217a2aa0f8427, type: 3}
+  - {fileID: 7507828834540974668, guid: 2d5fd093d49546449b6c3d0bba367082, type: 3}
+  - {fileID: 7507828834540974668, guid: 2d5fd093d49546449b6c3d0bba367082, type: 3}
+  - {fileID: 1958438413528271734, guid: d7c2955aec4cf474c9a0419043079e3f, type: 3}
+  - {fileID: 1958438413528271734, guid: db4fc76041d3ca841a5cf0361925b72e, type: 3}
+  - {fileID: 7507828834540974668, guid: ddbfe42e9ad59ff408d5d0a350ca605c, type: 3}
+  - {fileID: 7507828834540974668, guid: 30705d777bae5ef4ebfbc734b01cd8c1, type: 3}
+  - {fileID: 7507828834540974668, guid: 7c9e9a722ba19274bb9b2bdb4bda0ac0, type: 3}
+  - {fileID: 7507828834540974668, guid: 99f532442d215aa4fb7c9294bd09f505, type: 3}
+  - {fileID: 7507828834540974668, guid: 60e0dfed1a83a4d43aa6257975cc9e2c, type: 3}
+  - {fileID: 7507828834540974668, guid: 0693672ce0a3b9e4d8fc1d476070bc29, type: 3}
+  bottomRooms:
+  - {fileID: 1958438413528271734, guid: c0c4c235b8a3379469a6fb841bcafadd, type: 3}
+  - {fileID: 7507828834540974668, guid: 2e39cffe50088a04496d5036391828d8, type: 3}
+  - {fileID: 7507828834540974668, guid: 76deac2f535ab0241a0ee73fccdc55c4, type: 3}
+  - {fileID: 1958438413528271734, guid: 34cec620118a8174e90fe439457a7eed, type: 3}
+  - {fileID: 7507828834540974668, guid: 48b120ce864f6ea48a60e8112f63fbe5, type: 3}
+  - {fileID: 7507828834540974668, guid: e5fae5e42bf6f304ab82af3a3082f712, type: 3}
+  - {fileID: 7507828834540974668, guid: 2e793ad1c6e202a49a14180b5f461e53, type: 3}
+  - {fileID: 7507828834540974668, guid: 288d4cb2a2c0e1445b05364dc850f0c8, type: 3}
+  - {fileID: 7507828834540974668, guid: e17d5167fb76d424096a0e71a3b99d4e, type: 3}
+  - {fileID: 7507828834540974668, guid: c58477af354dddc448f5708b4551fa40, type: 3}
+  - {fileID: 7507828834540974668, guid: 772c32d1306dd4e4dba3cbdee123452a, type: 3}
+  - {fileID: 7507828834540974668, guid: 00a09228a37c628419546df20deab6c5, type: 3}
+  - {fileID: 7507828834540974668, guid: 2e39cffe50088a04496d5036391828d8, type: 3}
+  - {fileID: 1958438413528271734, guid: 34cec620118a8174e90fe439457a7eed, type: 3}
+  - {fileID: 1958438413528271734, guid: c0c4c235b8a3379469a6fb841bcafadd, type: 3}
+  - {fileID: 7507828834540974668, guid: e5fae5e42bf6f304ab82af3a3082f712, type: 3}
+  - {fileID: 7507828834540974668, guid: 2e793ad1c6e202a49a14180b5f461e53, type: 3}
+  - {fileID: 7507828834540974668, guid: 48b120ce864f6ea48a60e8112f63fbe5, type: 3}
+  - {fileID: 7507828834540974668, guid: 288d4cb2a2c0e1445b05364dc850f0c8, type: 3}
+  - {fileID: 7507828834540974668, guid: e17d5167fb76d424096a0e71a3b99d4e, type: 3}
+  - {fileID: 7507828834540974668, guid: 76deac2f535ab0241a0ee73fccdc55c4, type: 3}
+  leftRooms:
+  - {fileID: 7507828834540974668, guid: 68b0cbf98cb742246b7c890b077491e2, type: 3}
+  - {fileID: 7507828834540974668, guid: b73ad1ece2d09594f9a47e4134b431ec, type: 3}
+  - {fileID: 1958438413528271734, guid: f1cd9bb81e82c764383a7fbb26ccb7fd, type: 3}
+  - {fileID: 7507828834540974668, guid: ba7a85a3c1f94a44884c6eac3a9a2dee, type: 3}
+  - {fileID: 7507828834540974668, guid: 710872756cd3d8745b1f6c9c654d6a4a, type: 3}
+  - {fileID: 7507828834540974668, guid: cbb15b04c31345f43815c03ac3393d2d, type: 3}
+  - {fileID: 7507828834540974668, guid: f5f4bbc2db3043941aaf9de6667145ff, type: 3}
+  - {fileID: 7507828834540974668, guid: 06d230a8249ffda42becbde291e10c93, type: 3}
+  - {fileID: 7507828834540974668, guid: 6ef56371bc9693d4d8f402f5a62fef72, type: 3}
+  - {fileID: 7507828834540974668, guid: ed7a27bb0945a494aaa6dcb7c6040cf3, type: 3}
+  - {fileID: 7507828834540974668, guid: d387c7211ec1a304bb55d10c2c303ef6, type: 3}
+  - {fileID: 7507828834540974668, guid: 68b0cbf98cb742246b7c890b077491e2, type: 3}
+  - {fileID: 1958438413528271734, guid: f1cd9bb81e82c764383a7fbb26ccb7fd, type: 3}
+  - {fileID: 7507828834540974668, guid: cbb15b04c31345f43815c03ac3393d2d, type: 3}
+  - {fileID: 7507828834540974668, guid: 710872756cd3d8745b1f6c9c654d6a4a, type: 3}
+  - {fileID: 7507828834540974668, guid: ba7a85a3c1f94a44884c6eac3a9a2dee, type: 3}
+  - {fileID: 7507828834540974668, guid: f5f4bbc2db3043941aaf9de6667145ff, type: 3}
+  - {fileID: 7507828834540974668, guid: 06d230a8249ffda42becbde291e10c93, type: 3}
+  - {fileID: 7507828834540974668, guid: b73ad1ece2d09594f9a47e4134b431ec, type: 3}
+  rightRooms:
+  - {fileID: 1958438413528271734, guid: 64a47a9a3b93c1940af5d480fcac4824, type: 3}
+  - {fileID: 7507828834540974668, guid: 41e99cd74b936054aa9cb24762f35a83, type: 3}
+  - {fileID: 7507828834540974668, guid: 9c3b68b09e5fdd54198b84c2a1f8103d, type: 3}
+  - {fileID: 7507828834540974668, guid: 1d2a05e088c343348bffdc4bb75b347b, type: 3}
+  - {fileID: 7507828834540974668, guid: 1155d353b1db89d40929b21809868be1, type: 3}
+  - {fileID: 7507828834540974668, guid: 951e7f3a905160044a3ae2bed15af5c1, type: 3}
+  - {fileID: 7507828834540974668, guid: 1097c514f2d1fba4eb658996ec8741dd, type: 3}
+  - {fileID: 7507828834540974668, guid: 0886c2ae1bf2df94b93d257f0f8ba720, type: 3}
+  - {fileID: 7507828834540974668, guid: 7c13242c23a540d4bb486692759a4bb1, type: 3}
+  - {fileID: 7507828834540974668, guid: 5bd13f78dc136bc4283f350141406908, type: 3}
+  - {fileID: 7507828834540974668, guid: 929e868a7d67de145b70cacb1a826d93, type: 3}
+  - {fileID: 7507828834540974668, guid: 41e99cd74b936054aa9cb24762f35a83, type: 3}
+  - {fileID: 1958438413528271734, guid: 64a47a9a3b93c1940af5d480fcac4824, type: 3}
+  - {fileID: 7507828834540974668, guid: 1155d353b1db89d40929b21809868be1, type: 3}
+  - {fileID: 7507828834540974668, guid: 951e7f3a905160044a3ae2bed15af5c1, type: 3}
+  - {fileID: 7507828834540974668, guid: 1d2a05e088c343348bffdc4bb75b347b, type: 3}
+  - {fileID: 7507828834540974668, guid: 1097c514f2d1fba4eb658996ec8741dd, type: 3}
+  - {fileID: 7507828834540974668, guid: 0886c2ae1bf2df94b93d257f0f8ba720, type: 3}
+  - {fileID: 7507828834540974668, guid: 9c3b68b09e5fdd54198b84c2a1f8103d, type: 3}
+  walls:
+  - {fileID: 9150632478220881195, guid: 45d16c1cd6b94f54aabdc457c1667151, type: 3}
+  - {fileID: 9150632478220881195, guid: 774e7e9554185fe438a9ee059550aecd, type: 3}
+  - {fileID: 9150632478220881195, guid: e02ea0df87960b94380a0a2903439e9d, type: 3}
+  - {fileID: 9150632478220881195, guid: 78ec84a5b479d6348b687ca591189d50, type: 3}
+  roomList: []
+  waitTime: 5
+  exit: {fileID: 6238538724517290847, guid: 9fc746c69ac16f54c993562e0e653be9, type: 3}
